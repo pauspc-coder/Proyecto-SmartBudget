@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #F8FAFC;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #64748B;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.navbar .nav-link {
+  font-weight: 500;
+  color: #1E293B;
+  transition: 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #2563EB;
+}
+
+.btn {
+  border-radius: 12px;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #2563EB;
+  border: none;
+}
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-outline-primary {
+  border: 2px solid #2563EB;
+}
+.btn-outline-primary:hover {
+  background: #2563EB;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.4s;
+}
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content {
+  border: none;
+  border-radius: 12px;
+}
+
+.modal-header {
+  border: none;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.hero {
+  min-height: 95vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #eff6ff 0%, #ffffff 100%);
+  overflow: hidden;
+}
+.hero__title {
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.hero__text {
+  margin: 25px 0;
+  font-size: 1.2rem;
+}
+.hero img {
+  width: 100%;
+  max-width: 550px;
+}
+
+#features {
+  background: white;
+}
+#features h2 {
+  margin-bottom: 60px;
+}
+#features .card {
+  text-align: center;
+}
+
+.stats {
+  padding: 90px 0;
+}
+.stats h2 {
+  color: white;
+  font-size: 3rem;
+}
+.stats p {
+  color: white;
+}
+
+#process {
+  background: #F8FAFC;
+}
+#process h1 {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+#process h4 {
+  font-weight: 600;
+}
+
+#testimonials {
+  background: white;
+}
+#testimonials .card {
+  height: 100%;
+}
+
+.bg-primary h2 {
+  color: white;
+}
+.bg-primary p {
+  color: white;
+}
+
+footer p {
+  margin: 0;
+}
+
+.hero {
+  margin-bottom: 40px;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/*# sourceMappingURL=style.css.map */
